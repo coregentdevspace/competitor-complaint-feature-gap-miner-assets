@@ -1,0 +1,651 @@
+[
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "reliability",
+    "topFeatureLabels": [
+      "fix crashing app",
+      "freezes and crashes",
+      "login failure"
+    ],
+    "targetEvidenceCount": 7,
+    "targetComplaintCount": 7,
+    "targetRequestCount": 1,
+    "targetAverageSeverity": 3.86,
+    "targetPlatforms": [
+      "google_play",
+      "reddit"
+    ],
+    "targetQuotes": [
+      "I literally can't sign in",
+      "suddenly it freezes, it shuts down, it doesn't open, it doesn't do anything and then it crashes",
+      "please fix this"
+    ],
+    "gapId": "notion|reliability|unmet",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "UNMET_REQUEST",
+    "claim": "1 record in the supplied sample asks Notion for changes on reliability (fix crashing app, freezes and crashes); 6 more report problems on this theme. No competitor comparison evidence was found.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "32773acfe24c198d1231c252",
+      "983d6d9f3f89adbc4e20ca42",
+      "e8ce05670a8d1372098dc132",
+      "48e9cf335fc9368861a7927a",
+      "b7acd4906cb7da1816eebf2d",
+      "73b49f196c3894db18b21230",
+      "c4ca3d0f380d5e2d68cf204d"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 0,
+    "platformsRepresented": [
+      "google_play",
+      "reddit"
+    ],
+    "sourceDiversityStatus": "MULTI_PLATFORM",
+    "confidenceLevel": "HIGH",
+    "opportunityStatus": "SCORABLE",
+    "opportunityScore": 50,
+    "scoringComponents": {
+      "recurrence": 0.24,
+      "diversity": 1,
+      "severity": 0.71,
+      "explicitRequests": 0.14,
+      "competitorContrast": null
+    },
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only."
+    ],
+    "rank": 1
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "performance",
+    "topFeatureLabels": [
+      "app decline",
+      "app lagging",
+      "lagging and crashing"
+    ],
+    "targetEvidenceCount": 3,
+    "targetComplaintCount": 3,
+    "targetRequestCount": 0,
+    "targetAverageSeverity": 3.33,
+    "targetPlatforms": [
+      "google_play",
+      "reddit"
+    ],
+    "targetQuotes": [
+      "the app lately is lagging",
+      "for the past few weeks it's been lagging and crashing",
+      "I've still noticed a steady decline in how well the app works"
+    ],
+    "gapId": "notion|performance|unmet",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "UNMET_REQUEST",
+    "claim": "3 records in the supplied sample report performance problems with Notion. No competitor comparison evidence was found.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "983d6d9f3f89adbc4e20ca42",
+      "b7acd4906cb7da1816eebf2d",
+      "f481e0ce7a95b9632959a798"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 0,
+    "platformsRepresented": [
+      "google_play",
+      "reddit"
+    ],
+    "sourceDiversityStatus": "MULTI_PLATFORM",
+    "confidenceLevel": "MEDIUM",
+    "opportunityStatus": "SCORABLE",
+    "opportunityScore": 39,
+    "scoringComponents": {
+      "recurrence": 0.1,
+      "diversity": 1,
+      "severity": 0.58,
+      "explicitRequests": 0,
+      "competitorContrast": null
+    },
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only."
+    ],
+    "rank": 2
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "pricing_value",
+    "topFeatureLabels": [
+      "affordable plans",
+      "ai pricing changes",
+      "expensive per member"
+    ],
+    "targetEvidenceCount": 5,
+    "targetComplaintCount": 5,
+    "targetRequestCount": 2,
+    "targetAverageSeverity": 2,
+    "targetPlatforms": [
+      "reddit"
+    ],
+    "targetQuotes": [
+      "none of the plans are affordable.",
+      "offer a one-time lifetime membership to Notion users",
+      "Only 1/3 of my tokens are left when I use an AI model and provider of my choice"
+    ],
+    "gapId": "notion|pricing_value|obsidian",
+    "comparisonBrandId": "obsidian",
+    "comparisonBrandName": "Obsidian",
+    "gapType": "COMPARATIVE_ADVANTAGE",
+    "claim": "The supplied sample has 5 records with pricing value complaints or requests for Notion and 6 records praising Obsidian on the same theme. This suggests an Obsidian advantage in the sample, not verified feature parity.",
+    "comparisonEvidenceCount": 6,
+    "comparisonQuotes": [
+      "it's free",
+      "It is free of ads",
+      "I am paying less that ever with Notion"
+    ],
+    "targetEvidenceIds": [
+      "36880bf8059c09675ec98035",
+      "7ff6f14c2cefff0b12d4d05f",
+      "73b49f196c3894db18b21230",
+      "c4ca3d0f380d5e2d68cf204d",
+      "b441a26408cc088dd199d080"
+    ],
+    "comparisonEvidenceIds": [
+      "a508b890c73e60dc1e234047",
+      "629d723e57e64f7b176b8b52",
+      "73bb53a7013646608ce5d7ab",
+      "7ff6f14c2cefff0b12d4d05f",
+      "2ca2271a69aa5412f0504ae5",
+      "67e2eaffcfdbb392544fa8ad"
+    ],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 0,
+    "platformsRepresented": [
+      "google_play",
+      "reddit"
+    ],
+    "sourceDiversityStatus": "MULTI_PLATFORM",
+    "confidenceLevel": "MEDIUM",
+    "opportunityStatus": "SCORABLE",
+    "opportunityScore": 34,
+    "scoringComponents": {
+      "recurrence": 0.17,
+      "diversity": 0.5,
+      "severity": 0.25,
+      "explicitRequests": 0.4,
+      "competitorContrast": 0.75
+    },
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only."
+    ],
+    "rank": 3
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "other",
+    "topFeatureLabels": [
+      "ai being pushed",
+      "ai features push",
+      "block limit restriction"
+    ],
+    "targetEvidenceCount": 5,
+    "targetComplaintCount": 4,
+    "targetRequestCount": 2,
+    "targetAverageSeverity": 2,
+    "targetPlatforms": [
+      "google_play",
+      "reddit"
+    ],
+    "targetQuotes": [
+      "Why can't I just have a password",
+      "they have been pushing more and more use of AI whether you want to use it or not",
+      "The recent block limit seems to be very anti-user"
+    ],
+    "gapId": "notion|other|contradicted",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "CONTRADICTED_OR_AMBIGUOUS",
+    "claim": "Reviewers in the supplied sample both praise and criticise Notion on other; the evidence conflicts.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "30f71dbc2d323041ca829153",
+      "36880bf8059c09675ec98035",
+      "f481e0ce7a95b9632959a798",
+      "b441a26408cc088dd199d080",
+      "32773acfe24c198d1231c252"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 6,
+    "platformsRepresented": [
+      "google_play",
+      "reddit"
+    ],
+    "sourceDiversityStatus": "MULTI_PLATFORM",
+    "confidenceLevel": "LOW",
+    "opportunityStatus": "NOT_SCORED",
+    "opportunityScore": null,
+    "scoringComponents": null,
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only."
+    ],
+    "rank": 4
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "usability",
+    "topFeatureLabels": [
+      "ai intrusive prompts",
+      "block limit",
+      "blocks in pages"
+    ],
+    "targetEvidenceCount": 4,
+    "targetComplaintCount": 4,
+    "targetRequestCount": 0,
+    "targetAverageSeverity": 1.75,
+    "targetPlatforms": [
+      "google_play",
+      "reddit"
+    ],
+    "targetQuotes": [
+      "not really for quick note taking",
+      "getting under your feet every second you try to use it",
+      "we still don't have center text options"
+    ],
+    "gapId": "notion|usability|contradicted",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "CONTRADICTED_OR_AMBIGUOUS",
+    "claim": "Reviewers in the supplied sample both praise and criticise Notion on usability; the evidence conflicts.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "9cbf591ca22acb54ecbb2875",
+      "30f71dbc2d323041ca829153",
+      "f481e0ce7a95b9632959a798",
+      "73b49f196c3894db18b21230"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 7,
+    "platformsRepresented": [
+      "google_play",
+      "reddit"
+    ],
+    "sourceDiversityStatus": "MULTI_PLATFORM",
+    "confidenceLevel": "LOW",
+    "opportunityStatus": "NOT_SCORED",
+    "opportunityScore": null,
+    "scoringComponents": null,
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only."
+    ],
+    "rank": 5
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "offline_sync",
+    "topFeatureLabels": [
+      "offline access",
+      "offline cache",
+      "online dependency"
+    ],
+    "targetEvidenceCount": 2,
+    "targetComplaintCount": 2,
+    "targetRequestCount": 1,
+    "targetAverageSeverity": 2.5,
+    "targetPlatforms": [
+      "reddit"
+    ],
+    "targetQuotes": [
+      "I need my stuff to be offline, on my device",
+      "internet outages, etc.",
+      "the offline cache and the two years of bugs"
+    ],
+    "gapId": "notion|offline_sync|unmet",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "INSUFFICIENT_EVIDENCE",
+    "claim": "Only 2 records mention offline sync for Notion: too few to call it a gap.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "120eb392d19e668fcf07a9dc",
+      "73b49f196c3894db18b21230"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 0,
+    "platformsRepresented": [
+      "reddit"
+    ],
+    "sourceDiversityStatus": "SINGLE_PLATFORM",
+    "confidenceLevel": "LOW",
+    "opportunityStatus": "INSUFFICIENT_EVIDENCE",
+    "opportunityScore": null,
+    "scoringComponents": null,
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only.",
+      "Fewer than 3 independent records on this theme."
+    ],
+    "rank": 6
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "onboarding",
+    "topFeatureLabels": [
+      "starting page after login",
+      "steep learning curve"
+    ],
+    "targetEvidenceCount": 2,
+    "targetComplaintCount": 2,
+    "targetRequestCount": 0,
+    "targetAverageSeverity": 2.5,
+    "targetPlatforms": [
+      "google_play",
+      "reddit"
+    ],
+    "targetQuotes": [
+      "suddenly it just open the starting page which get started or login to your account",
+      "It's not easy for newcomers to pick up and start using."
+    ],
+    "gapId": "notion|onboarding|unmet",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "INSUFFICIENT_EVIDENCE",
+    "claim": "Only 2 records mention onboarding for Notion: too few to call it a gap.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "e8ce05670a8d1372098dc132",
+      "36880bf8059c09675ec98035"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 0,
+    "platformsRepresented": [
+      "google_play",
+      "reddit"
+    ],
+    "sourceDiversityStatus": "MULTI_PLATFORM",
+    "confidenceLevel": "LOW",
+    "opportunityStatus": "INSUFFICIENT_EVIDENCE",
+    "opportunityScore": null,
+    "scoringComponents": null,
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only.",
+      "Fewer than 3 independent records on this theme."
+    ],
+    "rank": 7
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "billing",
+    "topFeatureLabels": [
+      "meeting notes paywall"
+    ],
+    "targetEvidenceCount": 1,
+    "targetComplaintCount": 1,
+    "targetRequestCount": 0,
+    "targetAverageSeverity": 2,
+    "targetPlatforms": [
+      "reddit"
+    ],
+    "targetQuotes": [
+      "the AI Meeting Notes feature (which I use several hours per day) is also paywalled"
+    ],
+    "gapId": "notion|billing|unmet",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "INSUFFICIENT_EVIDENCE",
+    "claim": "Only 1 record mentions billing for Notion: too few to call it a gap.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "7ff6f14c2cefff0b12d4d05f"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 0,
+    "platformsRepresented": [
+      "reddit"
+    ],
+    "sourceDiversityStatus": "SINGLE_PLATFORM",
+    "confidenceLevel": "LOW",
+    "opportunityStatus": "INSUFFICIENT_EVIDENCE",
+    "opportunityScore": null,
+    "scoringComponents": null,
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only.",
+      "Fewer than 3 independent records on this theme."
+    ],
+    "rank": 8
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "collaboration",
+    "topFeatureLabels": [
+      "collaborative work",
+      "free guests limit"
+    ],
+    "targetEvidenceCount": 1,
+    "targetComplaintCount": 1,
+    "targetRequestCount": 0,
+    "targetAverageSeverity": 2,
+    "targetPlatforms": [
+      "reddit"
+    ],
+    "targetQuotes": [
+      "free guests are very limited"
+    ],
+    "gapId": "notion|collaboration|unmet",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "INSUFFICIENT_EVIDENCE",
+    "claim": "Only 1 record mentions collaboration for Notion: too few to call it a gap.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "c4ca3d0f380d5e2d68cf204d"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 1,
+    "platformsRepresented": [
+      "reddit"
+    ],
+    "sourceDiversityStatus": "SINGLE_PLATFORM",
+    "confidenceLevel": "LOW",
+    "opportunityStatus": "INSUFFICIENT_EVIDENCE",
+    "opportunityScore": null,
+    "scoringComponents": null,
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only.",
+      "Fewer than 3 independent records on this theme."
+    ],
+    "rank": 9
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "customization",
+    "topFeatureLabels": [
+      "disable ai feature",
+      "more features",
+      "nested notes structure"
+    ],
+    "targetEvidenceCount": 1,
+    "targetComplaintCount": 1,
+    "targetRequestCount": 0,
+    "targetAverageSeverity": 3,
+    "targetPlatforms": [
+      "google_play"
+    ],
+    "targetQuotes": [
+      "weren't able to turn off the ai feature"
+    ],
+    "gapId": "notion|customization|unmet",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "INSUFFICIENT_EVIDENCE",
+    "claim": "Only 1 record mentions customization for Notion: too few to call it a gap.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "412bba10a697ffb3aa616322"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 2,
+    "platformsRepresented": [
+      "google_play"
+    ],
+    "sourceDiversityStatus": "SINGLE_PLATFORM",
+    "confidenceLevel": "LOW",
+    "opportunityStatus": "INSUFFICIENT_EVIDENCE",
+    "opportunityScore": null,
+    "scoringComponents": null,
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only.",
+      "Fewer than 3 independent records on this theme."
+    ],
+    "rank": 10
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "integration",
+    "topFeatureLabels": [
+      "browser callback"
+    ],
+    "targetEvidenceCount": 1,
+    "targetComplaintCount": 1,
+    "targetRequestCount": 0,
+    "targetAverageSeverity": 3,
+    "targetPlatforms": [
+      "google_play"
+    ],
+    "targetQuotes": [
+      "browser callback takes me to the app launch screen"
+    ],
+    "gapId": "notion|integration|unmet",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "INSUFFICIENT_EVIDENCE",
+    "claim": "Only 1 record mentions integration for Notion: too few to call it a gap.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "b7acd4906cb7da1816eebf2d"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 0,
+    "platformsRepresented": [
+      "google_play"
+    ],
+    "sourceDiversityStatus": "SINGLE_PLATFORM",
+    "confidenceLevel": "LOW",
+    "opportunityStatus": "INSUFFICIENT_EVIDENCE",
+    "opportunityScore": null,
+    "scoringComponents": null,
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only.",
+      "Fewer than 3 independent records on this theme."
+    ],
+    "rank": 11
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feature_gap",
+    "analysisVersion": "cg-gap-v1",
+    "targetBrandId": "notion",
+    "targetBrandName": "Notion",
+    "themeId": "privacy",
+    "topFeatureLabels": [
+      "data leaks concern"
+    ],
+    "targetEvidenceCount": 1,
+    "targetComplaintCount": 1,
+    "targetRequestCount": 0,
+    "targetAverageSeverity": 2,
+    "targetPlatforms": [
+      "reddit"
+    ],
+    "targetQuotes": [
+      "I'm scared of all the hacks that have been happening, data leaks"
+    ],
+    "gapId": "notion|privacy|unmet",
+    "comparisonBrandId": null,
+    "comparisonBrandName": null,
+    "gapType": "INSUFFICIENT_EVIDENCE",
+    "claim": "Only 1 record mentions privacy for Notion: too few to call it a gap.",
+    "comparisonEvidenceCount": null,
+    "comparisonQuotes": [],
+    "targetEvidenceIds": [
+      "120eb392d19e668fcf07a9dc"
+    ],
+    "comparisonEvidenceIds": [],
+    "evidenceIdsTruncated": false,
+    "targetPositiveCount": 0,
+    "platformsRepresented": [
+      "reddit"
+    ],
+    "sourceDiversityStatus": "SINGLE_PLATFORM",
+    "confidenceLevel": "LOW",
+    "opportunityStatus": "INSUFFICIENT_EVIDENCE",
+    "opportunityScore": null,
+    "scoringComponents": null,
+    "caveats": [
+      "Sample selection is non-random; counts describe the supplied records only.",
+      "Fewer than 3 independent records on this theme."
+    ],
+    "rank": 12
+  }
+]

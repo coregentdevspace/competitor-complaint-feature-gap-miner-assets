@@ -1,0 +1,4466 @@
+[
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "32773acfe24c198d1231c252",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "a475a6e6-f1a4-4d77-8f97-c576401840b1",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T22:45:46.000Z",
+    "rating": 1,
+    "productId": "notion.id",
+    "variantId": "0.6.4392",
+    "language": "en",
+    "originalTextExcerpt": "I literally can't sign in. They keep on sending me codes, I keep on entering them, it says it's forwarding me to the app, it does not forward me to the app. I have even tried clicking the 'magic link' button, and that signed me in on my phone's browser. But that did not transfer to my app when I clicked to open the website in the app. The app is fully updated, what the hell is going on? Why can't I just have a password like every other website and app out there?",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "reliability",
+      "other"
+    ],
+    "featureLabels": [
+      "sign in flow",
+      "app forwarding",
+      "magic link login",
+      "password login"
+    ],
+    "explicitRequests": [
+      "password login"
+    ],
+    "evidenceQuotes": [
+      "I literally can't sign in",
+      "it says it's forwarding me to the app, it does not forward me to the app",
+      "that signed me in on my phone's browser",
+      "Why can't I just have a password"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "sign in flow",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "I literally can't sign in",
+        "evidenceStart": 0,
+        "evidenceEnd": 25,
+        "confidence": 0.99,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "app forwarding",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "it says it's forwarding me to the app, it does not forward me to the app",
+        "evidenceStart": 83,
+        "evidenceEnd": 155,
+        "confidence": 0.98,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "magic link login",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "that signed me in on my phone's browser",
+        "evidenceStart": 213,
+        "evidenceEnd": 252,
+        "confidence": 0.86,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "REQUEST",
+        "themeId": "other",
+        "themeType": "MISSING_FEATURE",
+        "featureLabel": "password login",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "Why can't I just have a password",
+        "evidenceStart": 390,
+        "evidenceEnd": 422,
+        "confidence": 0.95,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "15ee4112fe88216459e387e92ff7f7185d2aa835bdc34bcebeceabb502e2f381",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:49:58.277Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "983d6d9f3f89adbc4e20ca42",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "3de5c77b-bb98-410d-b67e-4b65684bbf79",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T21:58:16.000Z",
+    "rating": 2,
+    "productId": "notion.id",
+    "variantId": "0.6.4324",
+    "language": "en",
+    "originalTextExcerpt": "hey all, the app lately is lagging. You scroll through your notes or in your notes and suddenly it freezes, it shuts down, it doesn't open, it doesn't do anything and then it crashes. please fix this , we'd appreciate it. I use Notion on a daily basis.",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "performance",
+      "reliability"
+    ],
+    "featureLabels": [
+      "app lagging",
+      "freezes and crashes",
+      "fix crashing app"
+    ],
+    "explicitRequests": [
+      "fix crashing app"
+    ],
+    "evidenceQuotes": [
+      "the app lately is lagging",
+      "suddenly it freezes, it shuts down, it doesn't open, it doesn't do anything and then it crashes",
+      "please fix this"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "performance",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "app lagging",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "the app lately is lagging",
+        "evidenceStart": 9,
+        "evidenceEnd": 34,
+        "confidence": 0.99,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "freezes and crashes",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "suddenly it freezes, it shuts down, it doesn't open, it doesn't do anything and then it crashes",
+        "evidenceStart": 87,
+        "evidenceEnd": 182,
+        "confidence": 0.99,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "REQUEST",
+        "themeId": "reliability",
+        "themeType": "MISSING_FEATURE",
+        "featureLabel": "fix crashing app",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "please fix this",
+        "evidenceStart": 184,
+        "evidenceEnd": 199,
+        "confidence": 0.97,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "0d81727d434e7b79b07ebe14d0827942751169b79b0271970bcdebc9c5d9c0f4",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:49:58.277Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "dbf4aa3e294eae03e849778d",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "e8fe9373-9824-4fdc-93c7-43cb62aa319a",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T20:17:51.000Z",
+    "rating": 5,
+    "productId": "notion.id",
+    "variantId": "0.6.4324",
+    "language": "en",
+    "originalTextExcerpt": "Best way to stay organised .",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "usability"
+    ],
+    "featureLabels": [
+      "staying organised"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Best way to stay organised"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "staying organised",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Best way to stay organised",
+        "evidenceStart": 0,
+        "evidenceEnd": 26,
+        "confidence": 0.97,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "ffa8358774ea030a46dcefe6183d33bd6c6b22a5dc54fa6eac89d04a5151dc5d",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:49:58.277Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "9cbf591ca22acb54ecbb2875",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "8f1104bb-6624-4a2f-a080-e88bbb3e3cd0",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T12:42:49.000Z",
+    "rating": 4,
+    "productId": "notion.id",
+    "variantId": "0.6.4392",
+    "language": "en",
+    "originalTextExcerpt": "it's cool. not really for quick note taking but everything else under the sun in regards to productivity",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "other",
+      "usability"
+    ],
+    "featureLabels": [
+      "productivity features",
+      "quick note taking"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "everything else under the sun in regards to productivity",
+      "not really for quick note taking"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "productivity features",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "everything else under the sun in regards to productivity",
+        "evidenceStart": 48,
+        "evidenceEnd": 104,
+        "confidence": 0.9,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "quick note taking",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "not really for quick note taking",
+        "evidenceStart": 11,
+        "evidenceEnd": 43,
+        "confidence": 0.88,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "d18669874c3b8b670289969e33e80c7782980744afc5d8f79b55f1de33b9f743",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:49:58.277Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "e8ce05670a8d1372098dc132",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "d56044ea-2335-425c-9896-025528c9ff80",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T09:35:40.000Z",
+    "rating": 1,
+    "productId": "notion.id",
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "it is the worst app i have ever seen cuz whenever I try to logging it get logged then it goes blank nd then suddenly it just open the starting page which get started or login to your account i have doing this for like 1 and a half hour nd I'm just frustrated now",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "reliability",
+      "onboarding"
+    ],
+    "featureLabels": [
+      "login flow",
+      "starting page after login"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "whenever I try to logging it get logged then it goes blank",
+      "suddenly it just open the starting page which get started or login to your account"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "login flow",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "whenever I try to logging it get logged then it goes blank",
+        "evidenceStart": 41,
+        "evidenceEnd": 99,
+        "confidence": 0.96,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "onboarding",
+        "themeType": "USABILITY",
+        "featureLabel": "starting page after login",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "suddenly it just open the starting page which get started or login to your account",
+        "evidenceStart": 108,
+        "evidenceEnd": 190,
+        "confidence": 0.85,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "e724eec1f6f7c38d5218ad0405f108b59bd023037339733fb4823c767237cd2f",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:00.289Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "30f71dbc2d323041ca829153",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "b0c083c0-166f-4030-a08c-474b93ce6014",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T09:06:44.000Z",
+    "rating": 2,
+    "productId": "notion.id",
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Notion was great, key word being was. recently they have been pushing more and more use of AI whether you want to use it or not. If you do not then good luck trying to not have it thrown in your face and proverbially getting under your feet every second you try to use it. Notion had a ton of great features that make the app worth using but it has left a sour taste in my mouth.",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "other",
+      "usability"
+    ],
+    "featureLabels": [
+      "great features",
+      "AI being pushed",
+      "AI intrusive prompts"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Notion had a ton of great features",
+      "they have been pushing more and more use of AI whether you want to use it or not",
+      "getting under your feet every second you try to use it"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "great features",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Notion had a ton of great features",
+        "evidenceStart": 273,
+        "evidenceEnd": 307,
+        "confidence": 0.91,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "other",
+        "themeType": "USABILITY",
+        "featureLabel": "AI being pushed",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "they have been pushing more and more use of AI whether you want to use it or not",
+        "evidenceStart": 47,
+        "evidenceEnd": 127,
+        "confidence": 0.92,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "AI intrusive prompts",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "getting under your feet every second you try to use it",
+        "evidenceStart": 217,
+        "evidenceEnd": 271,
+        "confidence": 0.81,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "bd77121dabe22701a63b2449f023b76386f2c61574f84acbede3b903374967af",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:00.289Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "412bba10a697ffb3aa616322",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "d28c38e1-ea41-43fc-a205-3f1bd274e470",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T06:13:48.000Z",
+    "rating": 1,
+    "productId": "notion.id",
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "the moment I noticed you weren't able to turn off the ai feature I deleted my account",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "customization"
+    ],
+    "featureLabels": [
+      "disable AI feature"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "weren't able to turn off the ai feature"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "customization",
+        "themeType": "MISSING_FEATURE",
+        "featureLabel": "disable AI feature",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "weren't able to turn off the ai feature",
+        "evidenceStart": 25,
+        "evidenceEnd": 64,
+        "confidence": 0.97,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "377a379b4fdbcc0530761497a19d5bf0ee5a28427a901efbb9645e1bf6193c8d",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:00.289Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "48e9cf335fc9368861a7927a",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "8be0d380-473f-4ece-aa8d-85dd6e9d7584",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T05:54:42.000Z",
+    "rating": 1,
+    "productId": "notion.id",
+    "variantId": "0.6.4324",
+    "language": "en",
+    "originalTextExcerpt": "Usually I'm happy with the app, but it's become nonfunctional for no apparent reason. While it functions in desktop or in browser, the app itself will ask me to log in, go through the entire process, than simply out me back in the login page to repeat. I've tried every solution to this and attempted to research anyone having similar issues only to find this is some buggy anomaly rendering the app useless.",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "reliability"
+    ],
+    "featureLabels": [
+      "login loop",
+      "app unusable"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "the app itself will ask me to log in",
+      "rendering the app useless"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "login loop",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "the app itself will ask me to log in",
+        "evidenceStart": 131,
+        "evidenceEnd": 167,
+        "confidence": 0.98,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "app unusable",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "rendering the app useless",
+        "evidenceStart": 382,
+        "evidenceEnd": 407,
+        "confidence": 0.94,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "f2caf031307e4964b14614eae7747e3122cfc442441cb5667213206b30585a4a",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:00.289Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "b7acd4906cb7da1816eebf2d",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "914cf4d6-c711-49fa-838a-a33a1bf4676c",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T02:48:02.000Z",
+    "rating": 1,
+    "productId": "notion.id",
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "not working, can't even login anymore. browser callback takes me to the app launch screen and nothing happens. for the past few weeks it's been lagging and crashing and now this. the performance on android is horrendous.",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "reliability",
+      "integration",
+      "performance"
+    ],
+    "featureLabels": [
+      "login failure",
+      "browser callback",
+      "lagging and crashing",
+      "android performance"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "can't even login anymore",
+      "browser callback takes me to the app launch screen",
+      "for the past few weeks it's been lagging and crashing",
+      "the performance on android is horrendous"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "login failure",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "can't even login anymore",
+        "evidenceStart": 13,
+        "evidenceEnd": 37,
+        "confidence": 0.99,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "integration",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "browser callback",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "browser callback takes me to the app launch screen",
+        "evidenceStart": 39,
+        "evidenceEnd": 89,
+        "confidence": 0.91,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "performance",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "lagging and crashing",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "for the past few weeks it's been lagging and crashing",
+        "evidenceStart": 111,
+        "evidenceEnd": 164,
+        "confidence": 0.98,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "performance",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "android performance",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "the performance on android is horrendous",
+        "evidenceStart": 179,
+        "evidenceEnd": 219,
+        "confidence": 0.98,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "73aede40d1a6905f10ce32e4e6eebedd2952d66778f2e46a7cbfc9227c7bd893",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:02.994Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "ded948a00c6d3de0a58a825a",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "ebc9d5ac-94ea-49c4-8e9f-74e56f9f0e13",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-01T22:32:22.000Z",
+    "rating": 5,
+    "productId": "notion.id",
+    "variantId": "0.6.4324",
+    "language": "en",
+    "originalTextExcerpt": "I love this application. I'm a fountain pen enthusiast, and I use it to organize my pen and inks. Because of its mobile application, I have my collection at the ready.",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "usability",
+      "other"
+    ],
+    "featureLabels": [
+      "mobile application",
+      "organize collections"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Because of its mobile application",
+      "I use it to organize my pen and inks"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "mobile application",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Because of its mobile application",
+        "evidenceStart": 98,
+        "evidenceEnd": 131,
+        "confidence": 0.94,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "organize collections",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I use it to organize my pen and inks",
+        "evidenceStart": 60,
+        "evidenceEnd": 96,
+        "confidence": 0.87,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "863dc6560e422338855d46daa6eda9cc651c6f5450b4578482df82584a0a9871",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:02.994Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "f8edc679d4531a89bf34efa8",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "43721565-c55a-4b9b-b0c3-d91b2202b670",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-02T05:36:20.000Z",
+    "rating": 5,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "so good and minimalstic.",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "usability"
+    ],
+    "featureLabels": [
+      "minimalistic design"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "so good and minimalstic"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "minimalistic design",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "so good and minimalstic",
+        "evidenceStart": 0,
+        "evidenceEnd": 23,
+        "confidence": 0.98,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "b3fa73fb50e226bafc5208c8fad9970acd9568e855cd28c10bfd25d3ea4f27f6",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:02.994Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "a508b890c73e60dc1e234047",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "c5a0543a-5a4c-4f81-a7a3-c1b61abfb792",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-01T21:13:20.000Z",
+    "rating": 4,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "I chose this app because it's free and has a professional UI, it's easy to use and navigate. BUT... i can't sync my devices!!!!??? without paying a premium What kind of note taking app won't sync with my devices unless I pay??? So the search goes on for an local/offline note taking app that will sync my phone, laptop and PC...",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "pricing_value",
+      "usability",
+      "offline_sync"
+    ],
+    "featureLabels": [
+      "free app",
+      "easy to use and navigate",
+      "device sync",
+      "premium paywall",
+      "sync phone laptop PC"
+    ],
+    "explicitRequests": [
+      "sync phone laptop PC"
+    ],
+    "evidenceQuotes": [
+      "it's free",
+      "it's easy to use and navigate",
+      "i can't sync my devices",
+      "without paying a premium",
+      "will sync my phone, laptop and PC"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "pricing_value",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "free app",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "it's free",
+        "evidenceStart": 25,
+        "evidenceEnd": 34,
+        "confidence": 0.96,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "easy to use and navigate",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "it's easy to use and navigate",
+        "evidenceStart": 62,
+        "evidenceEnd": 91,
+        "confidence": 0.97,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "offline_sync",
+        "themeType": "MISSING_FEATURE",
+        "featureLabel": "device sync",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "i can't sync my devices",
+        "evidenceStart": 100,
+        "evidenceEnd": 123,
+        "confidence": 0.98,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "premium paywall",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "without paying a premium",
+        "evidenceStart": 131,
+        "evidenceEnd": 155,
+        "confidence": 0.93,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "REQUEST",
+        "themeId": "offline_sync",
+        "themeType": "MISSING_FEATURE",
+        "featureLabel": "sync phone laptop PC",
+        "explicitRequest": true,
+        "severity": 2,
+        "evidenceQuote": "will sync my phone, laptop and PC",
+        "evidenceStart": 292,
+        "evidenceEnd": 325,
+        "confidence": 0.9,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "53e7c0fc3347772a58d2e5037cf673826cbc855d8da8f031eeb6c9b5c5bd591e",
+    "qualityFlags": [
+      "QUOTE_NOT_VERIFIED"
+    ],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:02.994Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "b7ea80ec08f385f6b5f901b7",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "20a6898e-490e-4e07-8013-469d977b77f3",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-12-01T16:52:13.000Z",
+    "rating": 4,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "I want to love it but it's a bit difficult to use for me, as a layperson who isn't super familiar with programming languages or markdown or what have you. Also I really wish I could just click a button and add check boxes for lists, instead of using markdown. And I think that only one person should have to pay for the subscription to be able to have a synced vault they share with someone else. Otherwise, it has a lot of potential.",
+    "classification": "FEATURE_REQUEST",
+    "sentiment": "MIXED",
+    "themes": [
+      "usability",
+      "pricing_value",
+      "other"
+    ],
+    "featureLabels": [
+      "hard to use",
+      "click to add checkboxes",
+      "shared vault pricing",
+      "has potential"
+    ],
+    "explicitRequests": [
+      "click to add checkboxes",
+      "shared vault pricing"
+    ],
+    "evidenceQuotes": [
+      "it's a bit difficult to use for me",
+      "I really wish I could just click a button and add check boxes for lists",
+      "only one person should have to pay for the subscription",
+      "Otherwise, it has a lot of potential"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "hard to use",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "it's a bit difficult to use for me",
+        "evidenceStart": 22,
+        "evidenceEnd": 56,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "REQUEST",
+        "themeId": "usability",
+        "themeType": "MISSING_FEATURE",
+        "featureLabel": "click to add checkboxes",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "I really wish I could just click a button and add check boxes for lists",
+        "evidenceStart": 160,
+        "evidenceEnd": 231,
+        "confidence": 0.98,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "REQUEST",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "shared vault pricing",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "only one person should have to pay for the subscription",
+        "evidenceStart": 277,
+        "evidenceEnd": 332,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "has potential",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Otherwise, it has a lot of potential",
+        "evidenceStart": 397,
+        "evidenceEnd": 433,
+        "confidence": 0.88,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "3208d36e624702d46360bc77e3e306363f90eea7b06bb55fa1cd72c229cea5cc",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:05.620Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "a3f4319d85dd881d7162fe76",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "06cfe6ce-c8b4-4789-af2e-1368e9b83ed7",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-30T10:46:05.000Z",
+    "rating": 4,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "Obsidian is great, only problem is with Obsidian Canvas, it is way too clunky vs Milanote. Embedding is basically useless (empty boxes), and the zoom is awful (same boxes). Cards don't auto-size, alignment is a mess jump), and groups overlap titles. The arrows are a mess if I move cards; constant \"creases\" and no logic. Mobile is just agony. \"Advanced Canvas\" exists proves the base app is bare-bones. i really want to make it work it, but the experience is just too frictional.",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "other",
+      "usability"
+    ],
+    "featureLabels": [
+      "Obsidian overall",
+      "Canvas clunkiness",
+      "embedding boxes",
+      "zoom behavior",
+      "card auto-size",
+      "mobile experience"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Obsidian is great",
+      "Obsidian Canvas, it is way too clunky",
+      "Embedding is basically useless (empty boxes)",
+      "the zoom is awful",
+      "Cards don't auto-size",
+      "Mobile is just agony"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "Obsidian overall",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Obsidian is great",
+        "evidenceStart": 0,
+        "evidenceEnd": 17,
+        "confidence": 0.98,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "Canvas clunkiness",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "Obsidian Canvas, it is way too clunky",
+        "evidenceStart": 40,
+        "evidenceEnd": 77,
+        "confidence": 0.97,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "other",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "embedding boxes",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "Embedding is basically useless (empty boxes)",
+        "evidenceStart": 91,
+        "evidenceEnd": 135,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "zoom behavior",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "the zoom is awful",
+        "evidenceStart": 141,
+        "evidenceEnd": 158,
+        "confidence": 0.97,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "card auto-size",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "Cards don't auto-size",
+        "evidenceStart": 173,
+        "evidenceEnd": 194,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "mobile experience",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "Mobile is just agony",
+        "evidenceStart": 322,
+        "evidenceEnd": 342,
+        "confidence": 0.9,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "fecf609c6b295ce66ad9a9149e98cc859f7adb9c795578128873015ad182eb92",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:05.620Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "629d723e57e64f7b176b8b52",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "767ae661-3da5-40d5-8ed0-226764d4c4c2",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-30T02:54:48.000Z",
+    "rating": 5,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "Obsidian is an amazing app to take daily notes. It's a highly customizable app. It is free of ads... 30.11.26",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "usability",
+      "customization",
+      "pricing_value"
+    ],
+    "featureLabels": [
+      "daily notes",
+      "highly customizable",
+      "free of ads"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Obsidian is an amazing app to take daily notes",
+      "It's a highly customizable app",
+      "It is free of ads"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "daily notes",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Obsidian is an amazing app to take daily notes",
+        "evidenceStart": 0,
+        "evidenceEnd": 46,
+        "confidence": 0.98,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "customization",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "highly customizable",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "It's a highly customizable app",
+        "evidenceStart": 48,
+        "evidenceEnd": 78,
+        "confidence": 0.99,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "pricing_value",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "free of ads",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "It is free of ads",
+        "evidenceStart": 80,
+        "evidenceEnd": 97,
+        "confidence": 0.99,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "c73feeb3d594bcd916b5ff6b4da1ef14dde02656709457ccb19da0931f9618a8",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:05.620Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "50d4a0a2c2f7a3e197e0ebab",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "bfa16efe-b6f3-4dc0-80aa-c16dbe12b102",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-28T18:49:27.000Z",
+    "rating": 3,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "I mean it's good, but could benefit from a mobile overhaul. I don't need the desktop experience bloat on my mobile",
+    "classification": "FEATURE_REQUEST",
+    "sentiment": "MIXED",
+    "themes": [
+      "other",
+      "usability"
+    ],
+    "featureLabels": [
+      "overall app quality",
+      "mobile overhaul",
+      "desktop experience bloat"
+    ],
+    "explicitRequests": [
+      "mobile overhaul"
+    ],
+    "evidenceQuotes": [
+      "it's good",
+      "could benefit from a mobile overhaul",
+      "I don't need the desktop experience bloat on my mobile"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "overall app quality",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "it's good",
+        "evidenceStart": 7,
+        "evidenceEnd": 16,
+        "confidence": 0.88,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "REQUEST",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "mobile overhaul",
+        "explicitRequest": true,
+        "severity": 2,
+        "evidenceQuote": "could benefit from a mobile overhaul",
+        "evidenceStart": 22,
+        "evidenceEnd": 58,
+        "confidence": 0.97,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "desktop experience bloat",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "I don't need the desktop experience bloat on my mobile",
+        "evidenceStart": 60,
+        "evidenceEnd": 114,
+        "confidence": 0.92,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "f800b8a6f1068f1f4cfaf0a54bfe3728d97e55f9efe0383a00e8630889e7ad6a",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:05.620Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "92f64841d14f89e21a3edf7d",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "a2abced6-562c-4761-8c4d-0d4878261ffd",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-28T11:50:22.000Z",
+    "rating": 3,
+    "productId": "md.obsidian",
+    "variantId": "1.10.6",
+    "language": "en",
+    "originalTextExcerpt": "It was nice while it lasted. Now they're starting to promote slop. UPD: I appreciate the reply. It brings some hope that this trust may come back. And it is not an overreaction. It is an extrapolation based on experience with literally every other service so far. I hope the trend will not continue and then I can hapily go back.",
+    "classification": "COMPLAINT",
+    "sentiment": "MIXED",
+    "themes": [
+      "other",
+      "support"
+    ],
+    "featureLabels": [
+      "promoting slop",
+      "reply from support",
+      "stop trend"
+    ],
+    "explicitRequests": [
+      "stop trend"
+    ],
+    "evidenceQuotes": [
+      "Now they're starting to promote slop",
+      "I appreciate the reply",
+      "I hope the trend will not continue"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "promoting slop",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Now they're starting to promote slop",
+        "evidenceStart": 29,
+        "evidenceEnd": 65,
+        "confidence": 0.86,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "support",
+        "themeType": "SERVICE",
+        "featureLabel": "reply from support",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I appreciate the reply",
+        "evidenceStart": 72,
+        "evidenceEnd": 94,
+        "confidence": 0.75,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "REQUEST",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "stop trend",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "I hope the trend will not continue",
+        "evidenceStart": 264,
+        "evidenceEnd": 298,
+        "confidence": 0.67,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "MEDIUM",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "57477866bb64e7ba4bacedbadc9dec60bc0d51acee09b119b9f5a89c853ab032",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:08.030Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "210b2e337e9b3f6343e4d2fe",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "2eef42d0-a39b-4778-905b-e017d37d46f7",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-28T01:54:26.000Z",
+    "rating": 5,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "This app make our life smooth",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "other"
+    ],
+    "featureLabels": [
+      "smooth experience"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "This app make our life smooth"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "smooth experience",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "This app make our life smooth",
+        "evidenceStart": 0,
+        "evidenceEnd": 29,
+        "confidence": 0.89,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "725eaafc89cdaa9d88da96f8d82e51793531fdaabec24409ae3e84b7ccb2d1d6",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:08.030Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "2f2250535af637d323c55f54",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "401d1f18-7ff0-4bba-bc76-67b7eb796c81",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-28T01:42:44.000Z",
+    "rating": 5,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "Really love Obsidian! It's great for keeping my notes, ideas and everything organised in one place. I like how customisable it is and how I can link notes together. It takes a bit of time to get used to, but once you do, it's super useful. Definitely worth trying!",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "usability",
+      "customization",
+      "other",
+      "onboarding"
+    ],
+    "featureLabels": [
+      "organized notes",
+      "customisable app",
+      "link notes together",
+      "learning curve"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "keeping my notes, ideas and everything organised in one place",
+      "I like how customisable it is",
+      "how I can link notes together",
+      "It takes a bit of time to get used to"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "organized notes",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "keeping my notes, ideas and everything organised in one place",
+        "evidenceStart": 37,
+        "evidenceEnd": 98,
+        "confidence": 0.97,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "customization",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "customisable app",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I like how customisable it is",
+        "evidenceStart": 100,
+        "evidenceEnd": 129,
+        "confidence": 0.98,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "link notes together",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "how I can link notes together",
+        "evidenceStart": 134,
+        "evidenceEnd": 163,
+        "confidence": 0.98,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "onboarding",
+        "themeType": "USABILITY",
+        "featureLabel": "learning curve",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "It takes a bit of time to get used to",
+        "evidenceStart": 165,
+        "evidenceEnd": 202,
+        "confidence": 0.93,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "474c965ea5936b8fe017d1767db7497c81d87f352d352725fbbec643522ef34d",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:08.030Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "39f21cdf1cfdb108cd0a9754",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "2991d37d-5568-44ab-aee0-00e0a627817e",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-26T19:51:45.000Z",
+    "rating": 5,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "Can you help me? when I click select all, all the options to copy cut etc don't show up.",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "usability"
+    ],
+    "featureLabels": [
+      "select all menu"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "when I click select all, all the options to copy cut etc don't show up"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "select all menu",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "when I click select all, all the options to copy cut etc don't show up",
+        "evidenceStart": 17,
+        "evidenceEnd": 87,
+        "confidence": 0.96,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "b15cab99d03758b1fcfbef7c31c78136cb67a8c9aef86c27bd3f8acea870d15d",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:08.030Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "b4ad5a287298c36c7fc85f79",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "b6a64719-7ccf-4a27-b104-4c8ae66ed03a",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-26T12:43:57.000Z",
+    "rating": 5,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "i simply love it. been loving it since late 2021!",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "other"
+    ],
+    "featureLabels": [
+      "overall experience",
+      "long-term satisfaction"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "i simply love it",
+      "been loving it since late 2021"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "overall experience",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "i simply love it",
+        "evidenceStart": 0,
+        "evidenceEnd": 16,
+        "confidence": 0.99,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "long-term satisfaction",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "been loving it since late 2021",
+        "evidenceStart": 18,
+        "evidenceEnd": 48,
+        "confidence": 0.96,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "7ccfc3dc05f14c027b9a05dbb4cc8546be14645edfca35434557167e353cfccc",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:11.235Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "395684d7c8169cf0fc6136fa",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "5a7a571a-cf7c-413c-bc6f-59474cc48a75",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-26T08:47:28.000Z",
+    "rating": 5,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "This app is the best app I have ever worked with",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "other"
+    ],
+    "featureLabels": [
+      "overall experience"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "This app is the best app I have ever worked with"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "overall experience",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "This app is the best app I have ever worked with",
+        "evidenceStart": 0,
+        "evidenceEnd": 48,
+        "confidence": 0.98,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "e0d753ebe74569d592e092cbe380501e338e34554598a51c3c9168d0eafd55e9",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:11.235Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "73bb53a7013646608ce5d7ab",
+    "brandId": "obsidian",
+    "brandName": "Obsidian",
+    "brandsMentioned": [
+      "Obsidian"
+    ],
+    "sourcePlatform": "google_play",
+    "sourceId": "google_play_reviews",
+    "sourceActor": "coregent/app-reviews-scraper",
+    "sourceDatasetId": "RGqpZRGsLhylS0uGJ",
+    "sourceRecordId": "fc4361c2-a47f-4664-b485-871b0a017cc8",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-25T21:22:00.000Z",
+    "rating": 5,
+    "productId": "md.obsidian",
+    "variantId": "1.15.1",
+    "language": "en",
+    "originalTextExcerpt": "Admittedly, Obsidian did not meet my expectations. I was very excited about the node-based information management and all the capabilities. I feel like you spend more time optimizing it rather than using it, and all these approaches like \"Zettelkasten\" do not seem very productive to me. I still give it 5/5* because it's free and because it works as a decent substitute for simple Note apps. I use it to just dump information. I am also very happy about the great performance.",
+    "classification": "COMPLAINT",
+    "sentiment": "MIXED",
+    "themes": [
+      "usability",
+      "pricing_value",
+      "performance"
+    ],
+    "featureLabels": [
+      "too much optimization",
+      "free app",
+      "simple note substitute",
+      "great performance"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "you spend more time optimizing it rather than using it",
+      "it's free",
+      "it works as a decent substitute for simple Note apps",
+      "I am also very happy about the great performance"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "too much optimization",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "you spend more time optimizing it rather than using it",
+        "evidenceStart": 152,
+        "evidenceEnd": 206,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "pricing_value",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "free app",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "it's free",
+        "evidenceStart": 317,
+        "evidenceEnd": 326,
+        "confidence": 0.99,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "simple note substitute",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "it works as a decent substitute for simple Note apps",
+        "evidenceStart": 339,
+        "evidenceEnd": 391,
+        "confidence": 0.94,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "performance",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "great performance",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I am also very happy about the great performance",
+        "evidenceStart": 428,
+        "evidenceEnd": 476,
+        "confidence": 0.99,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "b499ac58a72692a056a0fa373dc49059a3b0428615e798de19194fdd75abe52c",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "google_play_reviews"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:11.235Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "36880bf8059c09675ec98035",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1y5xrmh",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1y5xrmh/notion_is_digging_its_grave/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-26T10:14:48.015Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Notion is digging it's grave ? I have been using Notion for years now, and it has served me quite well, even though I use it basically for notes and some tables. That's all. Even these took some time to learn. Building my entire second brain took years and patience. It's not easy for newcomers to pick up and start using. The recent block limit seems to be very anti-user, especially towards users who have been with Notion for so long. I wanted to support Notion in some form, as I use it almost da",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "onboarding",
+      "other",
+      "pricing_value"
+    ],
+    "featureLabels": [
+      "steep learning curve",
+      "block limit restriction",
+      "affordable plans",
+      "lifetime membership",
+      "lower yearly subscription",
+      "AI features"
+    ],
+    "explicitRequests": [
+      "lifetime membership",
+      "lower yearly subscription"
+    ],
+    "evidenceQuotes": [
+      "It's not easy for newcomers to pick up and start using.",
+      "The recent block limit seems to be very anti-user",
+      "none of the plans are affordable.",
+      "offer a one-time lifetime membership to Notion users",
+      "introduce something like a $10/year subscription for normal users.",
+      "we don't need any AI sh\\*t."
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "onboarding",
+        "themeType": "USABILITY",
+        "featureLabel": "steep learning curve",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "It's not easy for newcomers to pick up and start using.",
+        "evidenceStart": 267,
+        "evidenceEnd": 322,
+        "confidence": 0.94,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "other",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "block limit restriction",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "The recent block limit seems to be very anti-user",
+        "evidenceStart": 323,
+        "evidenceEnd": 372,
+        "confidence": 0.92,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "affordable plans",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "none of the plans are affordable.",
+        "evidenceStart": 509,
+        "evidenceEnd": 542,
+        "confidence": 0.98,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "REQUEST",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "lifetime membership",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "offer a one-time lifetime membership to Notion users",
+        "evidenceStart": 1190,
+        "evidenceEnd": 1242,
+        "confidence": 0.97,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "REQUEST",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "lower yearly subscription",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "introduce something like a $10/year subscription for normal users.",
+        "evidenceStart": 1247,
+        "evidenceEnd": 1313,
+        "confidence": 0.97,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "AI features",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "we don't need any AI sh\\*t.",
+        "evidenceStart": 1320,
+        "evidenceEnd": 1347,
+        "confidence": 0.84,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "b5aa86bc5677863458e3b4b67aaec650cf2f7a4c3d2c15826449f56e9db0de9b",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:11.235Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "0da28b452c6a9faa1b143291",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1xixw5o",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1xixw5o/i_tried_switching_from_notion_to_obsidian/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-10-29T22:11:59.711Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "I tried switching from Notion to Obsidian I recently tried moving from Notion to Obsidian because I liked the offline first approach and flexibility. The customization took more work than I expected with plug ins needed for a lot of the workflow. Syncing across devices was another issue. I eventually went back to Notion because I prefer its built in organization and polished interface. Has anyone else tried both? what made you choose one over the other?",
+    "classification": "COMPARISON",
+    "sentiment": "MIXED",
+    "themes": [
+      "offline_sync",
+      "customization",
+      "usability"
+    ],
+    "featureLabels": [
+      "offline first approach",
+      "flexibility",
+      "plugin setup",
+      "syncing across devices",
+      "built in organization",
+      "polished interface"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "liked the offline first approach",
+      "and flexibility",
+      "The customization took more work than I expected",
+      "Syncing across devices was another issue",
+      "I prefer its built in organization",
+      "and polished interface"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "offline_sync",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "offline first approach",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "liked the offline first approach",
+        "evidenceStart": 100,
+        "evidenceEnd": 132,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "customization",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "flexibility",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "and flexibility",
+        "evidenceStart": 133,
+        "evidenceEnd": 148,
+        "confidence": 0.86,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "customization",
+        "themeType": "USABILITY",
+        "featureLabel": "plugin setup",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "The customization took more work than I expected",
+        "evidenceStart": 150,
+        "evidenceEnd": 198,
+        "confidence": 0.93,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "offline_sync",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "syncing across devices",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "Syncing across devices was another issue",
+        "evidenceStart": 247,
+        "evidenceEnd": 287,
+        "confidence": 0.97,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "built in organization",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I prefer its built in organization",
+        "evidenceStart": 330,
+        "evidenceEnd": 364,
+        "confidence": 0.95,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "polished interface",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "and polished interface",
+        "evidenceStart": 365,
+        "evidenceEnd": 387,
+        "confidence": 0.96,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "0a36ba3cdf36e00c03b1775984ea785723c0d41deb1a6de4ca75b0adb55ea51c",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:14.351Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "f481e0ce7a95b9632959a798",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1xkk49u",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1xkk49u/looking_for_noai_alternatives_to_notion/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-10-31T20:10:52.565Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Looking for No-AI alternatives to Notion! UPDATED! I love Notion, been using it for years. I first got it back in 2019 and my favorite part is the flexibility and how well it helped me organize my thoughts as someone with AuDHD. I love how specific and detailed you can get with the formatting (even if we still don't have center text options), and the way that you can nest notes in ways that are customized to your own neural pathways and stuff. When Notion started adding AI, the features got in t",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "other",
+      "performance",
+      "usability",
+      "customization"
+    ],
+    "featureLabels": [
+      "AI features push",
+      "app decline",
+      "missing center text",
+      "flexible formatting",
+      "nested notes structure",
+      "formatting limitations"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "I hate how much they're willing to push AI into my face",
+      "I've still noticed a steady decline in how well the app works",
+      "we still don't have center text options",
+      "I love how specific and detailed you can get with the formatting",
+      "the way that you can nest notes in ways that are customized",
+      "it's terrible for formatting, databases, and efficient organization"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "AI features push",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "I hate how much they're willing to push AI into my face",
+        "evidenceStart": 771,
+        "evidenceEnd": 826,
+        "confidence": 0.95,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "performance",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "app decline",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "I've still noticed a steady decline in how well the app works",
+        "evidenceStart": 704,
+        "evidenceEnd": 765,
+        "confidence": 0.85,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "missing center text",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "we still don't have center text options",
+        "evidenceStart": 303,
+        "evidenceEnd": 342,
+        "confidence": 0.87,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "flexible formatting",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I love how specific and detailed you can get with the formatting",
+        "evidenceStart": 229,
+        "evidenceEnd": 293,
+        "confidence": 0.95,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "customization",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "nested notes structure",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "the way that you can nest notes in ways that are customized",
+        "evidenceStart": 349,
+        "evidenceEnd": 408,
+        "confidence": 0.92,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "formatting limitations",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "it's terrible for formatting, databases, and efficient organization",
+        "evidenceStart": 2051,
+        "evidenceEnd": 2118,
+        "confidence": 0.91,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "3068b31b137adcf221755867eff58af569eb0575e6e555bfcfafddc7ad4a5141",
+    "qualityFlags": [
+      "PII_REDACTED",
+      "AMBIGUOUS"
+    ],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:14.351Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "7ff6f14c2cefff0b12d4d05f",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1xsh6n2",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1xsh6n2/notion_ai_changed_my_life_and_ive_just_finished/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-10T07:58:26.149Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Notion AI Changed my Life! And I've just finished migrating to Obsidian I know there is a lot of negativity here around Notion and Notion AI, but this is not one of those posts. I love the company, the rapid pace of innovation and the tool the've made to organise my life for the past many years, but they've made 1 change that breaks everything I am happy with. I was a long time Notion user before all the AI stuff happened. Started out with Evernote many many years ago, but the second Notion and ",
+    "classification": "COMPARISON",
+    "sentiment": "MIXED",
+    "themes": [
+      "other",
+      "pricing_value",
+      "billing",
+      "privacy"
+    ],
+    "featureLabels": [
+      "company innovation pace",
+      "model selection limits",
+      "meeting notes paywall",
+      "pricing increased fourfold",
+      "local data storage",
+      "lower overall cost"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "I love the company, the rapid pace of innovation",
+      "Only 1/3 of my tokens are left when I use an AI model and provider of my choice",
+      "the AI Meeting Notes feature (which I use several hours per day) is also paywalled",
+      "My estimations around pricing for doing what I use to do quadruppel",
+      "Everything local, my own AI Subscriptions of choice connected",
+      "I am paying less that ever with Notion"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "company innovation pace",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I love the company, the rapid pace of innovation",
+        "evidenceStart": 178,
+        "evidenceEnd": 226,
+        "confidence": 0.91,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "model selection limits",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "Only 1/3 of my tokens are left when I use an AI model and provider of my choice",
+        "evidenceStart": 2210,
+        "evidenceEnd": 2289,
+        "confidence": 0.97,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "billing",
+        "themeType": "PRICING",
+        "featureLabel": "meeting notes paywall",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "the AI Meeting Notes feature (which I use several hours per day) is also paywalled",
+        "evidenceStart": 2812,
+        "evidenceEnd": 2894,
+        "confidence": 0.96,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "pricing increased fourfold",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "My estimations around pricing for doing what I use to do quadruppel",
+        "evidenceStart": 2896,
+        "evidenceEnd": 2963,
+        "confidence": 0.95,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "privacy",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "local data storage",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Everything local, my own AI Subscriptions of choice connected",
+        "evidenceStart": 3139,
+        "evidenceEnd": 3200,
+        "confidence": 0.93,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "pricing_value",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "lower overall cost",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I am paying less that ever with Notion",
+        "evidenceStart": 3277,
+        "evidenceEnd": 3315,
+        "confidence": 0.89,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "4801fa09cb687a705e3f7820243c014c7de3bfde53a2e073e707e161bc6fd752",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:14.351Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "120eb392d19e668fcf07a9dc",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1xkl2uk",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1xkl2uk/tips_for_moving_to_obsidian/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-10-31T20:52:17.323Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Tips for moving to Obsidian I love my Notion setup, it works exactly as I need and I use it literally every day. The only reason I want to switch is for offline purposes. I'm scared of all the hacks that have been happening, data leaks, big tech taking over the world (joking, not joking), internet outages, etc. I know, a bit overly dramatic. Anyway, I need my stuff to be offline, on my device. My question is, how do I even start? I literally have all my knowledge, notes, tutorials, resources on ",
+    "classification": "QUESTION",
+    "sentiment": "MIXED",
+    "themes": [
+      "usability",
+      "offline_sync",
+      "privacy"
+    ],
+    "featureLabels": [
+      "daily use",
+      "works as needed",
+      "offline access",
+      "data leaks concern",
+      "online dependency"
+    ],
+    "explicitRequests": [
+      "offline access"
+    ],
+    "evidenceQuotes": [
+      "I love my Notion setup",
+      "it works exactly as I need",
+      "I need my stuff to be offline, on my device",
+      "I'm scared of all the hacks that have been happening, data leaks",
+      "internet outages, etc."
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "daily use",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I love my Notion setup",
+        "evidenceStart": 28,
+        "evidenceEnd": 50,
+        "confidence": 0.95,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "works as needed",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "it works exactly as I need",
+        "evidenceStart": 52,
+        "evidenceEnd": 78,
+        "confidence": 0.97,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "REQUEST",
+        "themeId": "offline_sync",
+        "themeType": "MISSING_FEATURE",
+        "featureLabel": "offline access",
+        "explicitRequest": true,
+        "severity": 2,
+        "evidenceQuote": "I need my stuff to be offline, on my device",
+        "evidenceStart": 352,
+        "evidenceEnd": 395,
+        "confidence": 0.98,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "privacy",
+        "themeType": "OTHER",
+        "featureLabel": "data leaks concern",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "I'm scared of all the hacks that have been happening, data leaks",
+        "evidenceStart": 171,
+        "evidenceEnd": 235,
+        "confidence": 0.86,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "offline_sync",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "online dependency",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "internet outages, etc.",
+        "evidenceStart": 290,
+        "evidenceEnd": 312,
+        "confidence": 0.64,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "169b5b56793891779b6bd4012161756fbf551328a9c2b159b8b5e7057e99aa24",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:14.351Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "0aa8fd9388cc91b4010f2e4b",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19t6o2r86nzhd",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1y5dnv3/obsidian_or_something_else_after_block_limit/19t6o2r86nzhd/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-25T20:23:56.472Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Obsidian is no where near a replacement for Notion. Its a replacement for note app with some basic database features, but Notion is 1000x more than that",
+    "classification": "COMPARISON",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "usability",
+      "other"
+    ],
+    "featureLabels": [
+      "basic database features",
+      "more than note app"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Obsidian is no where near a replacement for Notion",
+      "Notion is 1000x more than that"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "OTHER",
+        "featureLabel": "basic database features",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Obsidian is no where near a replacement for Notion",
+        "evidenceStart": 0,
+        "evidenceEnd": 50,
+        "confidence": 0.96,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "more than note app",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Notion is 1000x more than that",
+        "evidenceStart": 122,
+        "evidenceEnd": 152,
+        "confidence": 0.94,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "16a7096a903266461ac2fdf14bce6b7d460e1eb6843f2b1c2c00fa4ddbd3e7ae",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:17.349Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "c75d873f934ac688f7e070af",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19sxn8ina30o3",
+    "sourceUrl": "https://www.reddit.com/r/ObsidianMD/comments/1y0o8s8/ive_turned_obsidian_into_frankenstein/19sxn8ina30o3/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-20T19:00:58.507Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Same experience here. Make.md almost made me leave Obsidian when I had just started using it about two and a half years ago.",
+    "classification": "COMPARISON",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "other"
+    ],
+    "featureLabels": [
+      "started using Obsidian",
+      "Make.md issue"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "made me leave Obsidian",
+      "Make.md almost made me leave Obsidian"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "started using Obsidian",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "made me leave Obsidian",
+        "evidenceStart": 37,
+        "evidenceEnd": 59,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "Make.md issue",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Make.md almost made me leave Obsidian",
+        "evidenceStart": 22,
+        "evidenceEnd": 59,
+        "confidence": 0.84,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "CONFLICT",
+    "textHash": "9122e5004f99dbf09aeb2aec83519d379dfbf362e9efdc9533b1213d081bc152",
+    "qualityFlags": [
+      "ATTRIBUTION_CONFLICT",
+      "AMBIGUOUS"
+    ],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:17.349Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "2ca2271a69aa5412f0504ae5",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19t7vhjl26w83",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1y5xrmh/notion_is_digging_its_grave/19t7vhjl26w83/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-26T12:37:13.076Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Obsidian isn't always the solution for Notion users but it is a good product. I have been using it for 5 or 6 years and I've never had a plugin break on an update that I can remember. I have had some that stopped being maintained that I chose to switch away from just in case. But for an update to break a plugin is pretty rare. Also it is completely free unless you choose their native sync, which is not required and not the only way to sync (just the best way imo). And sync is either $5/month for",
+    "classification": "COMPARISON",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "reliability",
+      "pricing_value",
+      "billing",
+      "collaboration",
+      "export_import",
+      "support"
+    ],
+    "featureLabels": [
+      "plugin update stability",
+      "free plan",
+      "sync pricing",
+      "shared login vaults",
+      "importers for migration",
+      "responsive developers"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "I've never had a plugin break on an update",
+      "it is completely free unless you choose their native sync",
+      "Its pretty cheap.",
+      "My husband and I share a login with 10 vaults and it works just fine for us.",
+      "there are importers to help you bring in info",
+      "good program with responsive developers"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "reliability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "plugin update stability",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I've never had a plugin break on an update",
+        "evidenceStart": 120,
+        "evidenceEnd": 162,
+        "confidence": 0.97,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "free plan",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "it is completely free unless you choose their native sync",
+        "evidenceStart": 334,
+        "evidenceEnd": 391,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "billing",
+        "themeType": "PRICING",
+        "featureLabel": "sync pricing",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Its pretty cheap.",
+        "evidenceStart": 567,
+        "evidenceEnd": 584,
+        "confidence": 0.89,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "collaboration",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "shared login vaults",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "My husband and I share a login with 10 vaults and it works just fine for us.",
+        "evidenceStart": 585,
+        "evidenceEnd": 661,
+        "confidence": 0.83,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "export_import",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "importers for migration",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "there are importers to help you bring in info",
+        "evidenceStart": 701,
+        "evidenceEnd": 746,
+        "confidence": 0.82,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "support",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "responsive developers",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "good program with responsive developers",
+        "evidenceStart": 892,
+        "evidenceEnd": 931,
+        "confidence": 0.86,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "80b4e23deb128910d1230a99a512ebb0c9f5696019d7f7ad89f6fef5cac69b8d",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:17.350Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "ebe56ee26811888ed93f8d0c",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19t7jj5506vkw",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1y5dnv3/obsidian_or_something_else_after_block_limit/19t7jj5506vkw/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-26T08:09:10.294Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "1000x more in features. Everything you put in Notion pages counts as blocks, so idk how you can conclude that someone would only use it for notes. So many people keep recommending Obsidian without anyone having said anything about what their requirements are is just bad advice. And no one ever even explains their argument, other than owning your data, which is true, even if the app itself is closed source.",
+    "classification": "COMPARISON",
+    "sentiment": "MIXED",
+    "themes": [
+      "customization",
+      "usability",
+      "privacy"
+    ],
+    "featureLabels": [
+      "more features",
+      "blocks in pages",
+      "recommending without requirements",
+      "owning your data"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "1000x more in features",
+      "Everything you put in Notion pages counts as blocks",
+      "people keep recommending Obsidian without anyone having said anything about what their requirements are",
+      "other than owning your data, which is true"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "customization",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "more features",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "1000x more in features",
+        "evidenceStart": 0,
+        "evidenceEnd": 22,
+        "confidence": 0.92,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "blocks in pages",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Everything you put in Notion pages counts as blocks",
+        "evidenceStart": 24,
+        "evidenceEnd": 75,
+        "confidence": 0.9,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "recommending without requirements",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "people keep recommending Obsidian without anyone having said anything about what their requirements are",
+        "evidenceStart": 155,
+        "evidenceEnd": 258,
+        "confidence": 0.89,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEUTRAL",
+        "themeId": "privacy",
+        "themeType": "OTHER",
+        "featureLabel": "owning your data",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "other than owning your data, which is true",
+        "evidenceStart": 325,
+        "evidenceEnd": 367,
+        "confidence": 0.77,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "3191ac23a634b7984ea601377049e6bb264b694a0cd46e448ebd7edb58219e95",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:17.350Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "bccd4bc46509dda1f3f2e643",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1y28kfb",
+    "sourceUrl": "https://www.reddit.com/r/ProductivityApps/comments/1y28kfb/best_replacements_for_microsoft_todo_now_that_its/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-21T21:53:10.627Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Best replacements for Microsoft ToDo now that it's going away? 😢 Now that Microsoft is retiring its ToDo app, what are folks that use it looking at for a replacement? I need something that is cross-platform with Android, macOS, and iPadOS native apps. I am mostly interested in lists and less so with tasks and reminders, and I definitely don't need meeting recordings or anything like that. I saw that Superlist was having a 50% off Black Friday sale, and I installed it on all my devices and like ",
+    "classification": "COMPARISON",
+    "sentiment": "MIXED",
+    "themes": [
+      "usability",
+      "customization",
+      "pricing_value"
+    ],
+    "featureLabels": [
+      "rough UX",
+      "Android usability",
+      "simple list use",
+      "list-first interface",
+      "Black Friday sale",
+      "simple list app"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "it has a pretty rough UX as well",
+      "especially on Android, even with plugins installed",
+      "I need something on Android that is dead simple for packing lists",
+      "you can't customize the user interface to really make it a list-first tool",
+      "their Black Friday sale makes the choice easier",
+      "it's simple, great for lists, cross-platform"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "rough UX",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "it has a pretty rough UX as well",
+        "evidenceStart": 1206,
+        "evidenceEnd": 1238,
+        "confidence": 0.96,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "Android usability",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "especially on Android, even with plugins installed",
+        "evidenceStart": 1240,
+        "evidenceEnd": 1290,
+        "confidence": 0.92,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "simple list use",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "I need something on Android that is dead simple for packing lists",
+        "evidenceStart": 1292,
+        "evidenceEnd": 1357,
+        "confidence": 0.88,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "customization",
+        "themeType": "USABILITY",
+        "featureLabel": "list-first interface",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "you can't customize the user interface to really make it a list-first tool",
+        "evidenceStart": 553,
+        "evidenceEnd": 627,
+        "confidence": 0.98,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "UNASSIGNED",
+        "polarity": "POSITIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "Black Friday sale",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "their Black Friday sale makes the choice easier",
+        "evidenceStart": 1908,
+        "evidenceEnd": 1955,
+        "confidence": 0.84,
+        "brandName": null
+      },
+      {
+        "brandId": "UNASSIGNED",
+        "polarity": "POSITIVE",
+        "themeId": "customization",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "simple list app",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "it's simple, great for lists, cross-platform",
+        "evidenceStart": 1965,
+        "evidenceEnd": 2009,
+        "confidence": 0.9,
+        "brandName": null
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "3520193573856caf6c7314644f9528e9ea53dbaa6e4b280a300e368a6b6f747b",
+    "qualityFlags": [
+      "AMBIGUOUS"
+    ],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:21.515Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "af22fab4dd4aad2eba7be1c7",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1xzyxjs",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1xzyxjs/is_there_a_notion_alternative_built_into_google/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-19T03:11:35.540Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Is there a Notion alternative built into Google, Microsoft or Zoho’s suites? We already pay for an office suite, so I’m wondering if we really need Notion on top. Loop, Google Docs, Zoho... has anyone replaced Notion with one of these? How did it go?",
+    "classification": "QUESTION",
+    "sentiment": "NEUTRAL",
+    "themes": [
+      "other",
+      "pricing_value"
+    ],
+    "featureLabels": [
+      "Notion alternative suites",
+      "need for Notion"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Is there a Notion alternative built into Google, Microsoft or Zoho’s suites?",
+      "we really need Notion on top"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEUTRAL",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "Notion alternative suites",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Is there a Notion alternative built into Google, Microsoft or Zoho’s suites?",
+        "evidenceStart": 0,
+        "evidenceEnd": 76,
+        "confidence": 0.98,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEUTRAL",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "need for Notion",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "we really need Notion on top",
+        "evidenceStart": 133,
+        "evidenceEnd": 161,
+        "confidence": 0.91,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "167407ab5fb1557555c15fea3e0cf2c08e583b18a1da9e11d7f9c4b785d71228",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:21.515Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "38e71727622807f473dfe0e4",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1xwgz9j",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1xwgz9j/note_taking_app_slopocalypse_alternatives_to/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-14T23:53:23.369Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Note Taking App Slopocalypse: Alternatives to Notion With AI dramatically lowering the barrier to building software, we're seeing an explosion of new apps, especially in the note-taking space which already had a lot of options. Some are genuinely impressive. Others feel like hastily assembled clones with a fresh coat of paint. It's beginning to feel impossible to sort through it all. I'm curious how people distinguish between what's worth the time and what's outright slop. What are your biggest ",
+    "classification": "QUESTION",
+    "sentiment": "NEUTRAL",
+    "themes": [
+      "other"
+    ],
+    "featureLabels": [
+      "new note taking apps"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Alternatives to Notion"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEUTRAL",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "new note taking apps",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Alternatives to Notion",
+        "evidenceStart": 30,
+        "evidenceEnd": 52,
+        "confidence": 0.78,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "MEDIUM",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "2ad2d4ca56f9b512a7ceac92a1348b5199eb106176d5668aacc8337695bd5fdb",
+    "qualityFlags": [
+      "AMBIGUOUS"
+    ],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:21.515Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "73b49f196c3894db18b21230",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19t7qgq2cc334",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1y5xrmh/notion_is_digging_its_grave/19t7qgq2cc334/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-26T10:44:36.384Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "everyone always says they'll just vibe code their own notion like they'd also vibe code the sync engine, the mobile app, the offline cache and the two years of bugs that come after. good luck with that. i've watched people say the exact same thing about evernote and about todoist and they always come crawling back to the boring one that just works on their phone. the block limit though, yeah, that one is just insulting. i've got a page with a few thousand blocks of lecture notes from years ago a",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "reliability",
+      "offline_sync",
+      "usability",
+      "pricing_value"
+    ],
+    "featureLabels": [
+      "sync engine",
+      "mobile app",
+      "offline cache",
+      "block limit",
+      "premium block limit",
+      "remove block limits"
+    ],
+    "explicitRequests": [
+      "remove block limits"
+    ],
+    "evidenceQuotes": [
+      "they'd also vibe code the sync engine",
+      "the mobile app, the offline cache",
+      "the offline cache and the two years of bugs",
+      "the block limit though, yeah, that one is just insulting",
+      "apparently that's a premium lifestyle now",
+      "reversing the block thing would cost them nothing though"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "sync engine",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "they'd also vibe code the sync engine",
+        "evidenceStart": 66,
+        "evidenceEnd": 103,
+        "confidence": 0.86,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "mobile app",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "the mobile app, the offline cache",
+        "evidenceStart": 105,
+        "evidenceEnd": 138,
+        "confidence": 0.8,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "offline_sync",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "offline cache",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "the offline cache and the two years of bugs",
+        "evidenceStart": 121,
+        "evidenceEnd": 164,
+        "confidence": 0.82,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "block limit",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "the block limit though, yeah, that one is just insulting",
+        "evidenceStart": 366,
+        "evidenceEnd": 422,
+        "confidence": 0.98,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "premium block limit",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "apparently that's a premium lifestyle now",
+        "evidenceStart": 503,
+        "evidenceEnd": 544,
+        "confidence": 0.86,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "REQUEST",
+        "themeId": "pricing_value",
+        "themeType": "MISSING_FEATURE",
+        "featureLabel": "remove block limits",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "reversing the block thing would cost them nothing though",
+        "evidenceStart": 1169,
+        "evidenceEnd": 1225,
+        "confidence": 0.97,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "cdfe8fedaa9bfd616e8f32bb15538fe0fd090e85570d6565342db1b00c1bb54a",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:21.515Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "c4ca3d0f380d5e2d68cf204d",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19t81wd05v6ub",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1y5dnv3/obsidian_or_something_else_after_block_limit/19t81wd05v6ub/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-26T15:00:58.010Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Yes, if you’re looking for a tool for collaborative work then Notion is better (and wildly expensive per member, free guests are very limited for real collaboration). But if you are looking for a personal knowledge management system Obsidian wins all the way. I also just don’t trust Notion, they have made promises about features they were going to implement (specifically permissions features), they implemented them half-baked and then once I started changing my setup to use those features, they ",
+    "classification": "COMPARISON",
+    "sentiment": "MIXED",
+    "themes": [
+      "collaboration",
+      "pricing_value",
+      "reliability"
+    ],
+    "featureLabels": [
+      "collaborative work",
+      "expensive per member",
+      "free guests limit",
+      "promised permissions features",
+      "removed permissions features",
+      "bait and switch pricing"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Notion is better",
+      "wildly expensive per member",
+      "free guests are very limited",
+      "they have made promises about features",
+      "they removed them",
+      "They keep bait and switching their pricing."
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "collaboration",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "collaborative work",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Notion is better",
+        "evidenceStart": 62,
+        "evidenceEnd": 78,
+        "confidence": 0.88,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "expensive per member",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "wildly expensive per member",
+        "evidenceStart": 84,
+        "evidenceEnd": 111,
+        "confidence": 0.94,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "collaboration",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "free guests limit",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "free guests are very limited",
+        "evidenceStart": 113,
+        "evidenceEnd": 141,
+        "confidence": 0.92,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "promised permissions features",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "they have made promises about features",
+        "evidenceStart": 292,
+        "evidenceEnd": 330,
+        "confidence": 0.89,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "reliability",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "removed permissions features",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "they removed them",
+        "evidenceStart": 495,
+        "evidenceEnd": 512,
+        "confidence": 0.9,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "bait and switch pricing",
+        "explicitRequest": false,
+        "severity": 3,
+        "evidenceQuote": "They keep bait and switching their pricing.",
+        "evidenceStart": 514,
+        "evidenceEnd": 557,
+        "confidence": 0.97,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "50b89dbf068ea5708f92facc1fda5f48814175d1a23460b54a20ab2670232432",
+    "qualityFlags": [
+      "PII_REDACTED"
+    ],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:24.732Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "755682d7d248641374d9a193",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19t6enltdx14z",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1xzyxjs/is_there_a_notion_alternative_built_into_google/19t6enltdx14z/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-25T16:52:43.461Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Lol true notion was my second loved software when i tried it the first time, I’m building a self and managed hostable Notion alternative aimed at larger teams. A friend’s company has already cut their Notion spend by 50% using it. You own your data, can host it on your own infra, and sync everything to GitHub. Basically, if Notion and Obsidian had a baby. Would love to know if you’d be interested in giving it a shot. !img",
+    "classification": "SPAM",
+    "sentiment": "NEUTRAL",
+    "themes": [],
+    "featureLabels": [],
+    "explicitRequests": [],
+    "evidenceQuotes": [],
+    "claims": [],
+    "confidenceLevel": null,
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "2d47aa7a4e47907b71d3431e4d3ac00bbbbf514cf4b96a6bb244f1f554c75d0d",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:24.732Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "b441a26408cc088dd199d080",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1xolkcu",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1xolkcu/heres_an_easy_way_to_deal_with_notions_horrible/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-05T15:29:12.498Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Here's an easy way to deal with Notion's horrible changes: Stop using Notion AI Opt into free. Create MCP or API token. Use your own agent via Hermes, Claude, Codex, or wherever. Or just login with your own ChatGPT account and use that usage in Notion. Enough with this never-ending changing to the Notion AI. No one wants it. It's horrible. The usage is terrible. Complaining is a waste of time bc they clearly don't care. Move on, go to free, and use your own AI Agent or subscriptions, and stop pa",
+    "classification": "COMPLAINT",
+    "sentiment": "NEGATIVE",
+    "themes": [
+      "pricing_value",
+      "other"
+    ],
+    "featureLabels": [
+      "AI pricing changes",
+      "Notion AI usage",
+      "constant AI changes",
+      "use own AI agent"
+    ],
+    "explicitRequests": [
+      "use own AI agent"
+    ],
+    "evidenceQuotes": [
+      "stop paying them for these horrible changes",
+      "The usage is terrible",
+      "this never-ending changing to the Notion AI",
+      "use your own AI Agent or subscriptions"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "AI pricing changes",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "stop paying them for these horrible changes",
+        "evidenceStart": 493,
+        "evidenceEnd": 536,
+        "confidence": 0.88,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "Notion AI usage",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "The usage is terrible",
+        "evidenceStart": 342,
+        "evidenceEnd": 363,
+        "confidence": 0.95,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "NEGATIVE",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "constant AI changes",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "this never-ending changing to the Notion AI",
+        "evidenceStart": 265,
+        "evidenceEnd": 308,
+        "confidence": 0.92,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "REQUEST",
+        "themeId": "other",
+        "themeType": "OTHER",
+        "featureLabel": "use own AI agent",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "use your own AI Agent or subscriptions",
+        "evidenceStart": 449,
+        "evidenceEnd": 487,
+        "confidence": 0.84,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "6f274c11ccaf318cbccfda9606931cb67812fa3fc58206dc978b90699e38ef18",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:24.732Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "1a6f12fb6e49d6f9078c4bdf",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "POST:t3_1xsw2ke",
+    "sourceUrl": "https://www.reddit.com/r/ObsidianMD/comments/1xsw2ke/been_going_back_and_forth_between_bear_and/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-10T19:23:51.701Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Been going back and forth between Bear and Obsidian... ...and now with the price hike I'm finally settling on Obsidian. How can I get a similar clean writing look and feel in Obsidian, not a copy of the interface, but the minimalist feel. I'm thinking of going vanilla Obsidian for now to not get overwhelmed coming from a simple program like Bear. I'm not against some CSS though, but I can't really find the right way to do it. Any tips for this user finally joining \"the dark side\".",
+    "classification": "FEATURE_REQUEST",
+    "sentiment": "MIXED",
+    "themes": [
+      "customization",
+      "usability",
+      "pricing_value"
+    ],
+    "featureLabels": [
+      "minimalist writing look",
+      "vanilla setup",
+      "price hike"
+    ],
+    "explicitRequests": [
+      "minimalist writing look"
+    ],
+    "evidenceQuotes": [
+      "How can I get a similar clean writing look and feel in Obsidian",
+      "going vanilla Obsidian for now to not get overwhelmed",
+      "now with the price hike I'm finally settling on Obsidian"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "REQUEST",
+        "themeId": "customization",
+        "themeType": "MISSING_FEATURE",
+        "featureLabel": "minimalist writing look",
+        "explicitRequest": true,
+        "severity": 1,
+        "evidenceQuote": "How can I get a similar clean writing look and feel in Obsidian",
+        "evidenceStart": 120,
+        "evidenceEnd": 183,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEUTRAL",
+        "themeId": "usability",
+        "themeType": "USABILITY",
+        "featureLabel": "vanilla setup",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "going vanilla Obsidian for now to not get overwhelmed",
+        "evidenceStart": 255,
+        "evidenceEnd": 308,
+        "confidence": 0.83,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "pricing_value",
+        "themeType": "PRICING",
+        "featureLabel": "price hike",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "now with the price hike I'm finally settling on Obsidian",
+        "evidenceStart": 62,
+        "evidenceEnd": 118,
+        "confidence": 0.92,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "CONFLICT",
+    "textHash": "21d98217a3332405deacc899e3d65f02f235cc74ea99387915f2aae7a5d70a08",
+    "qualityFlags": [
+      "ATTRIBUTION_CONFLICT"
+    ],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:24.732Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "67e2eaffcfdbb392544fa8ad",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19s51ussppyrm",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1xixw5o/i_tried_switching_from_notion_to_obsidian/19s51ussppyrm/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-04T18:22:04.784Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Two different things went wrong for you and they have different answers. Sync is a real gap and it's fixable in an afternoon. Pick one mechanism and never add a second: Obsidian Sync if you want it to just work and don't mind paying, Syncthing if you want local and free, Git if you want history and don't mind thinking about it. The trap is running two at once on the same vault, which is how people lose weeks of notes to sync conflicts. On iOS, whatever you pick, expect the first index build to t",
+    "classification": "COMPARISON",
+    "sentiment": "MIXED",
+    "themes": [
+      "offline_sync",
+      "pricing_value",
+      "performance",
+      "usability"
+    ],
+    "featureLabels": [
+      "sync works well",
+      "free local sync",
+      "sync conflicts",
+      "slow iOS indexing",
+      "slow mobile search",
+      "phone friction advantage"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "Obsidian Sync if you want it to just work",
+      "Syncthing if you want local and free",
+      "running two at once on the same vault",
+      "the first index build to take a while",
+      "search to be near useless until it finishes",
+      "Notion wins on friction"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "offline_sync",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "sync works well",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Obsidian Sync if you want it to just work",
+        "evidenceStart": 169,
+        "evidenceEnd": 210,
+        "confidence": 0.82,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "pricing_value",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "free local sync",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Syncthing if you want local and free",
+        "evidenceStart": 234,
+        "evidenceEnd": 270,
+        "confidence": 0.9,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "offline_sync",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "sync conflicts",
+        "explicitRequest": false,
+        "severity": 4,
+        "evidenceQuote": "running two at once on the same vault",
+        "evidenceStart": 342,
+        "evidenceEnd": 379,
+        "confidence": 0.92,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "performance",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "slow iOS indexing",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "the first index build to take a while",
+        "evidenceStart": 474,
+        "evidenceEnd": 511,
+        "confidence": 0.89,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEGATIVE",
+        "themeId": "performance",
+        "themeType": "FUNCTIONAL_FAILURE",
+        "featureLabel": "slow mobile search",
+        "explicitRequest": false,
+        "severity": 2,
+        "evidenceQuote": "search to be near useless until it finishes",
+        "evidenceStart": 516,
+        "evidenceEnd": 559,
+        "confidence": 0.88,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "usability",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "phone friction advantage",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "Notion wins on friction",
+        "evidenceStart": 1064,
+        "evidenceEnd": 1087,
+        "confidence": 0.93,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "0edd97b9723c4510ee0a2c4b10af4eaaf88af5ac9b9ad1cc28d7988b6cf559e5",
+    "qualityFlags": [],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:27.585Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "1eea2a80d8d3e51fa9836f5d",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion",
+      "Obsidian"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19scrv62jxj5x",
+    "sourceUrl": "https://www.reddit.com/r/ObsidianMD/comments/1xr868f/to_all_the_students_who_use_obsidian_to_study_and/19scrv62jxj5x/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-09T02:15:06.951Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "I totally appreciate the philosophy and I think the “fun” I get from customizing and building is not proportional to actually using it habitually. So I feel this. But…. if this is how you use Obsidian, what sells you on it more than Notion, Bear, Apple Notes, etc.? I suppose having locally owned markdown files is standout for me, but anything else?",
+    "classification": "QUESTION",
+    "sentiment": "NEUTRAL",
+    "themes": [
+      "privacy",
+      "customization"
+    ],
+    "featureLabels": [
+      "locally owned markdown files",
+      "customizing and building"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "having locally owned markdown files is standout for me",
+      "the “fun” I get from customizing and building"
+    ],
+    "claims": [
+      {
+        "brandId": "obsidian",
+        "polarity": "POSITIVE",
+        "themeId": "privacy",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "locally owned markdown files",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "having locally owned markdown files is standout for me",
+        "evidenceStart": 276,
+        "evidenceEnd": 330,
+        "confidence": 0.95,
+        "brandName": "Obsidian"
+      },
+      {
+        "brandId": "obsidian",
+        "polarity": "NEUTRAL",
+        "themeId": "customization",
+        "themeType": "OTHER",
+        "featureLabel": "customizing and building",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "the “fun” I get from customizing and building",
+        "evidenceStart": 48,
+        "evidenceEnd": 93,
+        "confidence": 0.76,
+        "brandName": "Obsidian"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "MULTI_BRAND",
+    "textHash": "4e12e387491a8f226061fde00f6fca3a05cf6f4ff1143f948e5d73d4a55a3189",
+    "qualityFlags": [
+      "AMBIGUOUS"
+    ],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:27.585Z"
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "rowType": "feedback_evidence",
+    "recordKey": "ae3a4d7fca0217b0a39888bd",
+    "brandId": "notion",
+    "brandName": "Notion",
+    "brandsMentioned": [
+      "Notion"
+    ],
+    "sourcePlatform": "reddit",
+    "sourceId": "reddit_discussions",
+    "sourceActor": "coregent/reddit-competitor-intelligence",
+    "sourceDatasetId": "YzyzHGZ3C4r8yTvaS",
+    "sourceRecordId": "COMMENT:t1_19t8dfsxmx4f7",
+    "sourceUrl": "https://www.reddit.com/r/Notion/comments/1y5xrmh/notion_is_digging_its_grave/19t8dfsxmx4f7/",
+    "provenanceStatus": "SOURCE_ID_AND_URL",
+    "publishedAt": "2026-11-26T19:19:41.827Z",
+    "rating": null,
+    "productId": null,
+    "variantId": null,
+    "language": "en",
+    "originalTextExcerpt": "Look up Morrow. It's a local notion alternative. I'm using it and I love it.",
+    "classification": "PRAISE",
+    "sentiment": "POSITIVE",
+    "themes": [
+      "other"
+    ],
+    "featureLabels": [
+      "local notion alternative",
+      "using it and I love it"
+    ],
+    "explicitRequests": [],
+    "evidenceQuotes": [
+      "It's a local notion alternative",
+      "I'm using it and I love it"
+    ],
+    "claims": [
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "local notion alternative",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "It's a local notion alternative",
+        "evidenceStart": 16,
+        "evidenceEnd": 47,
+        "confidence": 0.93,
+        "brandName": "Notion"
+      },
+      {
+        "brandId": "notion",
+        "polarity": "POSITIVE",
+        "themeId": "other",
+        "themeType": "POSITIVE_EXPERIENCE",
+        "featureLabel": "using it and I love it",
+        "explicitRequest": false,
+        "severity": 1,
+        "evidenceQuote": "I'm using it and I love it",
+        "evidenceStart": 49,
+        "evidenceEnd": 75,
+        "confidence": 0.98,
+        "brandName": "Notion"
+      }
+    ],
+    "confidenceLevel": "HIGH",
+    "attributionStatus": "EXPLICIT",
+    "textHash": "05600ddb5ae1767340bcba8e04a8e7ef7a4792aed5751acaa9251beca59f5235",
+    "qualityFlags": [
+      "AMBIGUOUS"
+    ],
+    "discoveredViaSourceIds": [
+      "reddit_discussions"
+    ],
+    "billable": true,
+    "chargeEvent": "feedback-analyzed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "analysisVersion": "cg-gap-v1",
+    "promptVersion": "gap-extract-v1",
+    "analyzedAt": "2026-12-04T00:50:27.585Z"
+  }
+]
